@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Austin, Texas</title>
+</head>
+
+<body class="city">
+    <header class="austin-header">
+        <section id="city-name-header">
+            <h1>Austin, Texas</h1>
+            <p>Austin, Texas is the state capital known for its thriving technology industry,
+                live music scene, outdoor recreation, and rapidly growing population.</p>
+            <div id="img-overlay">
+                <img src="https://as2.ftcdn.net/v2/jpg/02/07/70/15/1000_F_207701510_aIa5eIHGxLg0LNNwp6BxsAnABjAEw6CM.jpg"
+                    alt="Austin, Texas skyline">
+            </div>
+        </section>
+    </header>
+    <section id="bottom-panel">
+        <ol id="header-nav">
+            <li><a href="#demographics">01 · Demographics</a></li>
+            <li><a href="#salary">02 · Salary</a></li>
+            <li><a href="#costofliving">03 · Cost of Living</a></li>
+            <li><a href="#weather">04 · Weather</a></li>
+            <li><a href="http://127.0.0.1:5500/d277-front-end-web-development/index.html" target="_blank">05 · State
+                    Homepage</a></li>
+        </ol>
+    </section>
+    <main class="city-grid">
+        <div class="left-container">
+            <section id="demographics">
+                <div class="intro">
+                    <h2><span>01</span> Demographics</h2>
+                    <p>Population composition and age distribution for Austin city limits</p>
+                </div>
+                <div class="banner">
+                    <img style="object-position: center 25%;"
+                        src="https://remote.com/hubfs/Remote%20Website%20-%202025/State%20Explorer%20Assets/texas-employment-guide.webp"
+                        alt="austin city overhead skyline">
+                </div>
+                <div class="information">
+                    <section id="population">
+                        <div class="population-container">
+                            <div id="population-card">
+                                <h3>Total Population</h3>
+                                <p>1,002,632</p>
+                                <p>2024</p>
+                            </div>
+                            <div id="population-card">
+                                <h3>Population Growth</h3>
+                                <p>+5.8%</p>
+                                <p>2020–2023</p>
+                            </div>
+                            <div id="population-card">
+                                <h3>Veterans</h3>
+                                <p>2.5%</p>
+                                <p>Of total population</p>
+                            </div>
+                            <div id="population-card">
+                                <h3>Median Household Size</h3>
+                                <p>2.43</p>
+                                <p>Persons per household</p>
+                            </div>
+                            <div id="population-card">
+                                <h3>Foreign Born</h3>
+                                <p>18.7%</p>
+                                <p>Of total population</p>
+                            </div>
+                            <div id="population-card">
+                                <h3>Educational Attainment</h3>
+                                <p>59.6%</p>
+                                <p>Bachelor’s degree or higher (age 25+)</p>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="demo-charts">
+                        <section id="race">
+                            <div class="race-container">
+                                <h3>Racial & Ethnic Composition</h3>
+                                <p>% of total population</p>
+                                <div class="racewrap">
+                                    <div class="race-chart-container">
+                                        <canvas id="racechart"></canvas>
+                                    </div>
+                                    <div class="race-legend">
+                                        <div><span class="legend-dot black"></span><span>White</span><span>47.0%</span>
+                                        </div>
+                                        <div><span class="legend-dot orange"></span><span>Hispanic or
+                                                Latino</span><span>31.9%</span>
+                                        </div>
+                                        <div><span
+                                                class="legend-dot darkgray"></span><span>Black</span><span>7.3%</span>
+                                        </div>
+                                        <div><span class="legend-dot white"></span><span>Asian</span><span>9.0%</span>
+                                        </div>
+                                        <div><span class="legend-dot lightgray"></span><span>Two or More
+                                                Races</span><span>4.3%</span></div>
+                                        <div><span class="legend-dot blue"></span><span>Native
+                                                American</span><span>0.6%</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section id="age">
+                            <div class="age-container">
+                                <h3>Age Distribution</h3>
+                                <p>% of population by age cohort</p>
+                                <div class="age-chart-container">
+                                    <canvas id="agechart"></canvas>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </section>
+            <section id="salary">
+                <div class="intro">
+                    <h2><span>02</span>Average Salaries</h2>
+                    <p>Austin, Texas's cost of living is 4% lower than the national average</p>
+                </div>
+                <div class="information">
+                    <section id="income-container">
+                        <div class="income-card">
+                            <h3>Average Salary</h3>
+                            <p>$72,036</p>
+                            <p id="pos">+3.24% Texas Avg</p>
+                        </div>
+                        <div class="income-card">
+                            <h3>Median Salary</h3>
+                            <p>$65,250</p>
+                            <p>2026</p>
+                        </div>
+                        <div class="income-card">
+                            <h3>Median Income Household</h3>
+                            <p>$93,658</p>
+                            <p>2024</p>
+                        </div>
+                        <div class="income-card">
+                            <h3>Per Capita Income</h3>
+                            <p>$62,862</p>
+                            <p>2024</p>
+                        </div>
+                        <div class="income-card">
+                            <h3>Poverty Rate</h3>
+                            <p>12%</p>
+                            <p>2025</p>
+                        </div>
+                        <div class="income-card">
+                            <h3>Unemployement Rate</h3>
+                            <p>4.1%</p>
+                            <p>2025</p>
+                        </div>
+                    </section>
+                    <section id="industry">
+                        <div class="industry-container">
+                            <div class="industry-table">
+                                <table>
+                                    <caption>Average vs. Median Annual Salary by Sector</caption>
+                                    <caption><span>USD · Sorted by average salary</span></caption>
+                                    <thead>
+                                        <tr>
+                                            <th>Sector</th>
+                                            <th>Avg Salary</th>
+                                            <th>Median</th>
+                                            <th>VS. National Avg</th>
+                                        </tr>
+                                    </thead>
+                                    <tr>
+                                        <td>Technology</td>
+                                        <td>$125,000</td>
+                                        <td>$118,000</td>
+                                        <td id="pos">+8.7%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Finance</td>
+                                        <td>$95,000</td>
+                                        <td>$88,000</td>
+                                        <td id="pos">+8.0%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Healthcare</td>
+                                        <td>$78,000</td>
+                                        <td>$72,000</td>
+                                        <td id="pos">+8.3%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Construction</td>
+                                        <td>$65,000</td>
+                                        <td>$61,000</td>
+                                        <td id="pos">+12.1%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Education</td>
+                                        <td>$58,000</td>
+                                        <td>$54,000</td>
+                                        <td id="pos">+11.5%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Retail</td>
+                                        <td>$41,000</td>
+                                        <td>$38,000</td>
+                                        <td id="pos">+13.9%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Hospitality</td>
+                                        <td>$39,000</td>
+                                        <td>$35,000</td>
+                                        <td>-</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section id="costofliving">
+                <div class="intro">
+                    <h2><span>03</span> Cost of Living</h2>
+                    <p>Austin's housing expenses are 3% lower than the national average</p>
+                </div>
+                <div class="information">
+                    <section id="housing">
+                        <div class="housing-container">
+                            <div class="housing-card">
+                                <h3>Cost Of Living Index</h3>
+                                <p>101.4</p>
+                            </div>
+                            <div class="housing-card">
+                                <h3>Median Home Price</h3>
+                                <p>$517,035</p>
+                            </div>
+                            <div class="housing-card">
+                                <h3>Median Rent</h3>
+                                <p>$1,552/mo</p>
+                            </div>
+                            <div class="housing-card">
+                                <h3>Property Tax Rate</h3>
+                                <p>1.97%</p>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="banner">
+                        <img src="https://imprintnews.org/wp-content/uploads/2020/09/Texas_State_Capitol_South_Facade_2015_Courtesy_of_the_Texas_State_Preservation_Board_FOR_ACVB_USE_ONLY_2_5475363b-0fb9-4455-9d69-037c8f7f2aa1.jpg"
+                            alt="Austin capital building">
+                    </div>
+                    <section id="utilities">
+                        <div class="intro">
+                            <h3>Utilities</h3>
+                            <p>Utility prices are 1% lower than the national average</p>
+                        </div>
+                        <div class="bill-container">
+                            <div class="bill-card">
+                                <h3>Electricity</h3>
+                                <p>$213.65</p>
+                            </div>
+                            <div class="bill-card">
+                                <h3>Phone</h3>
+                                <p>$205.27</p>
+                            </div>
+                            <div class="bill-card">
+                                <h3>Gas</h3>
+                                <p>$2.91/gallon</p>
+                            </div>
+                        </div>
+                        <div class="banner">
+                            <img src="https://t3.ftcdn.net/jpg/05/86/77/78/240_F_586777836_LixMReGgiyW16DmgVD1SUBCcZaSfC8M1.jpg"
+                                alt="Austin neighborhood">
+                        </div>
+                    </section>
+                    <section id="food">
+                        <div class="food-container">
+                            <div class="intro">
+                                <h3>Food & Groceries</h3>
+                                <p>Grocery prices are approximately 5% lower than the national average</p>
+                            </div>
+                            <div class="food-graph">
+                                <canvas id="foodchart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="healthcare">
+                        <div class="healthcare-container">
+                            <div class="intro">
+                                <h3>Healthcare</h3>
+                                <p>Healthcare costs are approximately 10% lower than the national average</p>
+                            </div>
+                            <div class="health-graph">
+                                <canvas id="healthchart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section id="weather">
+                <div class="intro">
+                    <h2><span>04</span> Weather</h2>
+                    <p>Austin, Texas features a humid subtropical climate characterized by long, hot summers and short,
+                        mild winters</p>
+                </div>
+                <div class="banner">
+                    <img src="https://media-production.lp-cdn.com/media/i25t62cawvuzzi3e3joh1ypk"
+                        alt="Austin, Texas river">
+                </div>
+                <div class="information">
+                    <section id="averages">
+                        <div class="average-card">
+                            <h3>Sunny Days / Year</h3>
+                            <p>300</p>
+                        </div>
+                        <div class="average-card">
+                            <h3>Average Humidity</h3>
+                            <p>64%</p>
+                        </div>
+                        <div class="average-card">
+                            <h3>Annual Rainfall</h3>
+                            <p>34.5 in</p>
+                        </div>
+                    </section>
+                    <section id="climate">
+                        <div class="climate-container">
+                            <div class="climate-card">
+                                <h3>Winter</h3>
+                                <p>Winters are short and mild. While daytime highs usually reach the 60s,
+                                    strong cold fronts ("Blue Northers") can cause temperatures to drop by
+                                    30°F in a matter of hours, occasionally bringing hard freezes</p>
+                            </div>
+                            <div class="climate-card">
+                                <h3>Spring</h3>
+                                <p>Spring is brief and highly variable. March and April offer comfortable warmth,
+                                    leading into a very wet May, which often bears the brunt of Central Texas's severe
+                                    weather and flash flooding risks</p>
+                            </div>
+                            <div class="climate-card">
+                                <h3>Summer</h3>
+                                <p>Summer is the dominant season. High temperatures routinely exceed 100°F in July and
+                                    August. High humidity can drive heat indices well above the actual air
+                                    temperature.</p>
+                            </div>
+                            <div class="climate-card">
+                                <h3>Fall</h3>
+                                <p>October brings a rapid drops in temperature. It is widely considered one of the
+                                    best times of the year to visit, though it features a secondary rainfall spike</p>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="year-temp">
+                        <div class="year-temp-container">
+                            <div class="intro">
+                                <h3>Montly Temperature Range</h3>
+                                <p>°F · Average daily high and low</p>
+                            </div>
+                            <div class="temp-graph">
+                                <canvas id="tempchart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+                    <section id="year-rain">
+                        <div class="year-rain-container">
+                            <div class="intro">
+                                <h3>Monthly Rainfall</h3>
+                                <p>Inches of precipitation</p>
+                            </div>
+                            <div class="rain-graph">
+                                <canvas id="rainchart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="weather-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Month</th>
+                                        <th>High (°F)</th>
+                                        <th>Low (°F)</th>
+                                        <th>Rain (in)</th>
+                                    </tr>
+                                </thead>
+                                <tr>
+                                    <td>January</td>
+                                    <td>62°</td>
+                                    <td>40°</td>
+                                    <td>2.7"</td>
+                                </tr>
+                                <tr>
+                                    <td>February</td>
+                                    <td>66°</td>
+                                    <td>44°</td>
+                                    <td>2.0"</td </tr>
+                                <tr>
+                                    <td>March</td>
+                                    <td>73°</td>
+                                    <td>51°</td>
+                                    <td>2.9"</td>
+                                </tr>
+                                <tr>
+                                    <td>April</td>
+                                    <td>80°</td>
+                                    <td>57°</td>
+                                    <td>2.5"</td>
+                                </tr>
+                                <tr>
+                                    <td>May</td>
+                                    <td>86°</td>
+                                    <td>66°</td>
+                                    <td>5.1"</td>
+                                </tr>
+                                <tr>
+                                    <td>June</td>
+                                    <td>93°</td>
+                                    <td>72°</td>
+                                    <td>3.8"</td>
+                                </tr>
+                                <tr>
+                                    <td>July</td>
+                                    <td>96°</td>
+                                    <td>74°</td>
+                                    <td>2.1"</td>
+                                </tr>
+                                <tr>
+                                    <td>August</td>
+                                    <td>97°</td>
+                                    <td>74°</td>
+                                    <td>2.8"</td>
+                                </tr>
+                                <tr>
+                                    <td>September</td>
+                                    <td>91°</td>
+                                    <td>69°</td>
+                                    <td>3.5"</td>
+                                </tr>
+                                <tr>
+                                    <td>October</td>
+                                    <td>82°</td>
+                                    <td>59°</td>
+                                    <td>4.1"</td>
+                                </tr>
+                                <tr>
+                                    <td>November</td>
+                                    <td>71°</td>
+                                    <td>49°</td>
+                                    <td>2.9"</td>
+                                </tr>
+                                <tr>
+                                    <td>December</td>
+                                    <td>63°</td>
+                                    <td>42°</td>
+                                    <td>2.7"</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
+        <aside class="right-container">
+            <section id="quick-facts">
+                <div class="quick-facts-container">
+                    <h2>Quick Facts</h2>
+                    <div class="quick-facts-card">
+                        <h3>Population</h3>
+                        <p>1,002,632</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Established</h3>
+                        <p>December 27, 1839</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Region</h3>
+                        <p>Central Texas; located within the Texas Hill Country</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Classification</h3>
+                        <p>Urban</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Land Area</h3>
+                        <p>327.5 mi²</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Elevation</h3>
+                        <p>489 ft</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Median Salary</h3>
+                        <p>$78,965</p>
+                    </div>
+                    <div class="quick-facts-card">
+                        <h3>Median Home Price</h3>
+                        <p>$517,035</p>
+                    </div>
+                </div>
+            </section>
+            <section id="city-links">
+                <div class="cities-nav">
+                    <h2>Major Metropolitan Areas</h2>
+                    <nav>
+                        <ul class="city-list">
+                            <li>
+                                <div class="texas-cities">
+                                    <h3><a href="austin.html"
+                                            target="_blank">Austin</a></h3>
+                                    <p>Culture and Capital</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="texas-cities">
+                                    <h3 class="current"><a
+                                            href="dallas.html"
+                                            target="_blank">Dallas</a></h3>
+                                    <p>Business and Modern</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="texas-cities">
+                                    <h3><a href="san-antonio.html"
+                                            target="_blank">San Antonio</a></h3>
+                                    <p>History</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="texas-cities">
+                                    <h3 class="current"><a
+                                            href="index.html"
+                                            target="_blank">Texas</a></h3>
+                                    <p>state homepage</p>
+                                </div>
+                            </li>
+                            <div class="texas-cities">
+                                <h3><a href="contactform.html"
+                                        target="_blank">Contact Form</a></h3>
+                                <p>Leave a question</p>
+                            </div>
+                        </ul>
+                    </nav>
+                </div>
+            </section>
+        </aside>
+    </main>
+    <footer class="city-footer">
+        <h4>Sources</h4>
+        <nav class="source-link">
+            <p><a href="https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225" target="_blank">U.S.
+                    Census
+                    Bureau. QuickFacts: Austin city, Texas</a></p>
+            <p><a href="https://comptroller.texas.gov/economy/economic-data/regions/2022/texas.php"
+                    target="_blank">Texas
+                    Comptroller of Public Accounts. Texas Economic Data: Regions</a></p>
+            <p><a href="https://www.weather.gov/ewx/" target="_blank">National Weather Service. Austin/San Antonio Local
+                    Climate Records and Climate Data</a></p>
+            <p><a href="https://weatherspark.com/y/8004/Average-Weather-in-Austin-Texas-United-States-Year-Round"
+                    target="_blank">Weather Spark. Average Weather in Austin, Texas, United States Year Round.</a></p>
+        </nav>
+    </footer>
+</body>
+
+</html>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const racechart = document.getElementById('racechart');
+
+    new Chart(racechart, {
+        type: 'doughnut',
+
+        data: {
+            labels: [
+                'White',
+                'Hispanic or Latino',
+                'Black',
+                'Asian',
+                'Two or More Races',
+                'Native American'
+            ],
+            datasets: [{
+                data: [
+                    47.0,
+                    31.9,
+                    7.3,
+                    9.0,
+                    4.3,
+                    0.6
+                ],
+                backgroundColor: [
+                    '#1C1917',
+                    '#BF5700',
+                    '#6B5E4E',
+                    '#D9D0BC',
+                    '#A89880',
+                    '#1F4E5F',
+                    '#7A263A',
+                    '#6F7B45'
+                ],
+
+                borderWidth: 2,
+                borderColor: '#f4efe4'
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+
+            plugins: {
+                legend: {
+                    display: false,
+                }
+            }
+        }
+    });
+</script>
+
+<script>
+    const agechart = document.getElementById('agechart');
+
+    new Chart('agechart', {
+        type: 'bar',
+
+        data: {
+            labels: [
+                '0-9',
+                '10-19',
+                '20-29',
+                '30-39',
+                '40-49',
+                '50-59',
+                '60-69',
+                '70-79',
+                '80+'
+            ],
+            datasets: [{
+                label: 'Population (%)',
+                data: [
+                    9.8,
+                    10.6,
+                    19.1,
+                    20.6,
+                    14.6,
+                    10.1,
+                    7.9,
+                    5.0,
+                    2.3
+                ],
+                backgroundColor:
+                    '#BF5700'
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+
+            indexAxis: 'y',
+
+            scales: {
+                x: {
+                    beginAtZero: true,
+                    title: {
+                        display: true
+                    },
+                    ticks: {
+                        callback: function (value) {
+                            return value + '%';
+                        }
+                    }
+                },
+                y: {
+                    title: {
+                        display: true
+                    }
+                }
+            },
+            plugins: {
+                legend: {
+                    display: false
+                }
+            }
+        }
+    });
+</script>
+
+<script>
+    const foodchart = document.getElementById('foodchart');
+
+    new Chart('foodchart', {
+        type: 'bar',
+
+        data: {
+            labels: [
+                'Bananas (Per Pound)',
+                'Bread (One Loaf)',
+                'Eggs (One Dozen)',
+                'Ground Beef (Per Pound)',
+                'Whole Milk (Half Gallon)',
+            ],
+            datasets: [{
+                label: 'Austin',
+                data: [
+                    0.75,
+                    3.94,
+                    4.29,
+                    7.25,
+                    4.64,
+                ],
+                backgroundColor: '#BF5700',
+                categoryPercentage: 0.8,
+                barPercentage: 1,
+                borderWidth: 0
+
+            },
+            {
+                label: 'Texas Average',
+                data: [
+                    0.65,
+                    1.85,
+                    2.50,
+                    6.82,
+                    1.90,
+                ],
+                backgroundColor: '#1C1917',
+                categoryPercentage: 0.8,
+                barPercentage: 1,
+                borderWidth: 0
+            }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+
+            indexAxis: 'y',
+
+            scales: {
+                y: {
+                    ticks: {
+                        font: {
+                            family: "'DM Mono', 'Courier New', monospace"
+                        }
+                    }
+                },
+
+                x: {
+                    title: {
+                        display: true,
+                        text: 'Average Cost ($USD)'
+                    },
+                    ticks: {
+                        callback: function (value) {
+                            return '$' + value;
+                        },
+                        font: {
+                            family: "'DM Mono', 'Courier New', monospace"
+                        }
+
+                    },
+                },
+
+            },
+        }
+    });
+</script>
+
+<script>
+    const healthchart = document.getElementById('healthchart');
+
+    new Chart('healthchart', {
+        type: 'bar',
+
+        data: {
+            labels: [
+                'Doctor Visit',
+                'Dentist Visit',
+                'Optometrist Visit',
+                'Prescription Drug',
+                'Veterinary Visit'
+            ],
+            datasets: [{
+                label: 'Austin',
+                data: [
+                    138.91,
+                    111.58,
+                    126.52,
+                    20.11,
+                    68.02
+                ],
+                backgroundColor: '#BF5700',
+                categoryPercentage: 0.8,
+                barPercentage: 1,
+                borderWidth: 0
+            },
+            {
+                label: 'Texas Average',
+                data: [
+                    155,
+                    165,
+                    95,
+                    11,
+                    75
+                ],
+                backgroundColor: '#1C1917',
+                categoryPercentage: 0.8,
+                barPercentage: 1,
+                borderWidth: 0
+            }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            indexAxis: 'y',
+
+            scales: {
+                y: {
+                    ticks: {
+                        font: {
+                            family: "'DM Mono', 'Courier New', monospace"
+                        }
+                    }
+                },
+
+                x: {
+                    title: {
+                        display: true,
+                        text: 'Average Cost ($USD)'
+                    },
+
+                    ticks: {
+                        callback: function (value) {
+                            return '$' + value;
+                        },
+                        font: {
+                            family: "'DM Mono', 'Courier New', monospace"
+                        }
+                    },
+                },
+
+            },
+        }
+    });
+</script>
+
+<script>
+    const tempchart = document.getElementById('tempchart');
+
+    new Chart('tempchart', {
+        type: 'line',
+
+        data: {
+            labels: [
+                'Jan',
+                'Feb',
+                'Mar',
+                'Apr',
+                'May',
+                'Jun',
+                'Jul',
+                'Aug',
+                'Sep',
+                'Oct',
+                'Nov',
+                'Dec'
+            ],
+            datasets: [{
+                label: 'High',
+                data: [
+                    62, 66, 73, 80, 86, 93,
+                    96, 97, 91, 82, 71, 63
+                ],
+                borderColor: '#BF5700',
+                backgroundColor:
+                    '#BF5700',
+                tension: 0.3
+            },
+            {
+                label: 'Low',
+                data: [
+                    40, 44, 51, 57, 66, 72,
+                    74, 74, 69, 59, 49, 42
+                ],
+                borderColor: '#6B5E4E',
+                backgroundColor:
+                    '#6B5E4E',
+                tension: 0.3
+            }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+
+            scales: {
+                y: {
+                    beginAtZero: false,
+                    title: {
+                        display: true,
+                        text: 'Temperature (F)'
+                    }
+                },
+
+            },
+        }
+    });
+</script>
+
+
+<script>
+    const rainchart = document.getElementById('rainchart');
+
+    new Chart('rainchart', {
+        type: 'line',
+
+        data: {
+            labels: [
+                'Jan',
+                'Feb',
+                'Mar',
+                'Apr',
+                'May',
+                'Jun',
+                'Jul',
+                'Aug',
+                'Sep',
+                'Oct',
+                'Nov',
+                'Dec'
+            ],
+            datasets: [{
+                label: 'Precipitation',
+                data: [
+                    2.7,
+                    2.0,
+                    2.9,
+                    2.5,
+                    5.1,
+                    3.8,
+                    2.1,
+                    2.8,
+                    3.5,
+                    4.1,
+                    2.9,
+                    2.7
+                ],
+                borderColor: 'rgb(70, 70, 115)',
+                backgroundColor:
+                    'rgb(70, 70, 115)',
+                tension: 0.3
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    title: {
+                        display: true,
+                        text: 'Precipitation (inches)'
+                    }
+                },
+
+            },
+        }
+    });
+</script>

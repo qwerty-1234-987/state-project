@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="validate.js" defer></script>
+    <title>Contact Form</title>
+</head>
+
+<body class="city">
+    <header class="austin-header">
+        <section id="city-name-header">
+            <h1>Leave a Question</h1>
+            <div id="img-overlay">
+                <img src="https://t3.ftcdn.net/jpg/02/66/64/66/240_F_266646642_aNmjlYn7MFTcY6GfrGCWyNvCuV3hd6h4.jpg"
+                    alt="Austin, Texas skyline">
+            </div>
+        </section>
+    </header>
+    <main class="contact-grid">
+        <div class="left-container">
+            <h1>Leave a question below</h1>
+            <form id="contactform">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <div class="grid-container">
+                        <div class="first-name">
+                            <label for="first">First Name:</label>
+                            <input type="text" id="first" name="first">
+                        </div>
+                        <div class="last-name">
+                            <label for="last">Last Name:</label>
+                            <input type="text" id="last" name="last">
+                        </div>
+                        <div class="e-mail">
+                            <label for="email">Email Address:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="confirm-email">
+                            <label for="confirmEmail">Confirm Email Address:</label>
+                            <input type=email id="confirmEmail" name="confirmEmail">
+                        </div>
+                    </div>
+                    <div class="question-box">
+                        <label for="question">Question:</label>
+                        <textarea id="question" name="question"></textarea>
+                    </div>
+                    <div class="submit-button">
+                        <button type="submit">Submit</button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+        <aside>
+            <div class="right-container" style="margin-top: 10px; padding-bottom: 20px;">
+                <section id="city-links">
+                    <div class="cities-nav">
+                        <h2>Major Metropolitan Areas</h2>
+                        <nav>
+                            <div class="texas-cities">
+                                <h3><a href="austin.html"
+                                        target="_blank">Austin</a></h3>
+                                <p>Culture and Capital</p>
+                            </div>
+                            <div class="texas-cities">
+                                <h3 class="current"><a
+                                        href="dallas.html"
+                                        target="_blank">Dallas</a></h3>
+                                <p>Business and Modern</p>
+                            </div>
+                            <div class="texas-cities">
+                                <h3><a href="san-antonio.html"
+                                        target="_blank">San Antonio</a></h3>
+                                <p>History</p>
+                            </div>
+                            <div class="texas-cities">
+                                <h3 class="current"><a
+                                        href="index.html"
+                                        target="_blank">Texas</a></h3>
+                                <p>state homepage</p>
+                            </div>
+                            <div class="texas-cities">
+                                <h3><a href="contactform.html"
+                                        target="_blank">Contact Form</a></h3>
+                                <p>Leave a question</p>
+                            </div>
+                        </nav>
+                    </div>
+                </section>
+            </div>
+        </aside>
+    </main>
+    <footer class="city-footer">
+        <h4>Sources</h4>
+        <nav class="source-link">
+            <p><a href="https://www.census.gov/quickfacts/fact/table/sanantoniocitytexas,dallascitytexas,austincitytexas/PST045225"
+                    target="_blank">U.S. Census Bureau. QuickFacts: San Antonio city, Texas</a></p>
+            <p><a href="https://comptroller.texas.gov/economy/economic-data/regions/2022/texas.php"
+                    target="_blank">Texas
+                    Comptroller of Public Accounts. Texas Economic Data: Regions</a></p>
+            <p><a href="https://myperfectweather.com/api/cityinfo/48113Dal/degF/Average-Weather-in-San-Antonio-Texas-United-States-Year-Round"
+                    target="_blank">Weather Spark. Average Weather in San Antonio, Texas, United States Year Round</a>
+            </p>
+        </nav>
+    </footer>
+</body>
+
+
+</html>
+
+<script>
+    const form = document.getElementById("contactform");
+
+    form.addEventListener("submit", function (event) {
+        const email = document.getElementById("email").value;
+        const confirmEmail = document.getElementById("confirmEmail").value;
+        if (email !== confirmEmail) {
+            alert("Emails do not match");
+            event.preventDefault();
+        }
+    });
+</script>

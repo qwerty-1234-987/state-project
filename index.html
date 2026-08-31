@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>State Homepage</title>
+</head>
+
+<body>
+    <header class="homepage-header">
+        <section id="homepage-top-panel">
+            <div class="homepage-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Flag_of_Texas.svg/330px-Flag_of_Texas.svg.png"
+                    alt="Texas state flag">
+            </div>
+            <div class="top-panel-words">
+                <h1> State of Texas</h1>
+                <p>Official State Reference — Est. 1845</p>
+            </div>
+        </section>
+        <section id="homepage-middle-panel">
+            <h1>The Lone Star<br>State</h1>
+            <p class="state-num">28th State of the Union</p>
+            <div class="img-overlay">
+                <img src="https://t4.ftcdn.net/jpg/02/70/45/13/240_F_270451308_ZO8memuo4d2UgQIcCTYyJCWHYeBFzQTO.jpghttps://t4.ftcdn.net/jpg/01/71/64/35/240_F_171643583_57hawsL6WJKCoudlu2KA0KTVf27XSWgO.jpghttps://t4.ftcdn.net/jpg/03/66/39/91/240_F_366399169_KvEVsfZImj63g5ADzPyFvxFmz7MuCvuN.jpghttps://t4.ftcdn.net/jpg/01/13/93/61/240_F_113936169_x7zdPv26toolAySgCIykk2lc9A2rCqOz.jpg"
+                    alt="texas longhorn">
+            </div>
+        </section>
+        <section id="homepage-bottom-panel">
+            <ul>
+                <li><a href="#History">History</a></li>
+                <li><a href="#Geography">Geography</a></li>
+                <li><a href="#Economy">Economy</a></li>
+                <li><a href="#Culture">Culture</a></li>
+            </ul>
+        </section>
+    </header>
+    <main>
+        <div class="general">
+            <div class="texas-information">
+                <section id="History">
+                    <h2>History</h2>
+                    <div style="width: 48px; height: 3px; background-color: rgb(191, 23, 34); margin-bottom: 1.5rem;">
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSLyifN0QEqV-bEYHPyTXarPYiK40ugA7wdTg4eoG30A&s=10"
+                        alt="Six flags that ruled over Texas">
+                    <p>The Texas region was home to Native American tribes such as the Caddo, Apache, and Comanche.
+                        In the 1500s, Spain colonized the region with the mission of spreading Christianity and
+                        maintaining control. In 1821, Mexico gained independence from Spain, and Texas became
+                        part of Mexico. Mexico allowed Americans to move into the region to encourage settlement,
+                        but soon conflict arose between the new settlers and the Mexican government, leading to
+                        the Texas Revolution. Texas won its independence in 1836 and became the Republic of Texas.
+                        In 1845, Texas was annexed into the United States, becoming the 28th state.
+                        During the Civil War (1861-1865), Texas joined the Confederacy before being readmitted into the
+                        United States.</p>
+                </section>
+                <section id="Geography">
+                    <h2>Geography</h2>
+                    <div style="width: 48px; height: 3px; background-color: rgb(191, 23, 34); margin-bottom: 1.5rem;">
+                    </div>
+                    <img src="https://texashighways.com/wp-content/uploads/2023/04/wildflower-gallery-longhorn-calf.jpg"
+                        alt="long horn standing in blue bonnets">
+                    <p>Texas is located in the southern United States, sharing borders with New Mexico,
+                        Oklahoma, Arkansas, Louisiana, and Mexico. Texas has a wide variety of natural
+                        features, including rivers, mountains, desert plains, forests, and wetlands.
+                        It also features the Big Bend National Park. Its climate also varies significantly,
+                        from humid subtropical in the east to semi-arid and arid in the west. The state is
+                        divided into four main regions: the Coastal Plains, the Great Plains, the North Central
+                        Plains, and the Mountains and Basins. </p>
+                </section>
+                <section id="Economy">
+                    <h2>Economy</h2>
+                    <div style="width: 48px; height: 3px; background-color: rgb(191, 23, 34); margin-bottom: 1.5rem;">
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-JsrQWvgN1NtvsHDfublPXb544_8xPUg-b1ZuKxaWpg&s=10"
+                        alt="city with tall buildings">
+                    <p>Texas features one of the largest economies and most diverse industries in the United States.
+                        It is a major leader not only in oil and gas but also in technology, agriculture, and
+                        manufacturing. It has a strong agricultural output, including cattle, cotton, and crops.
+                        It invests heavily in renewable energy, such as wind power and petroleum. Larger cities such
+                        as Austin and Dallas feature large workforces and business-friendly environments to support
+                        economic growth.</p>
+                </section>
+                <section id="Culture">
+                    <h2>Culture</h2>
+                    <div style="width: 48px; height: 3px; background-color: rgb(191, 23, 34); margin-bottom: 1.5rem;">
+                    </div>
+                    <img src="https://authentictexas.com/wp-content/uploads/i27-legacy-tslac-rodeo-cleaned.jpg"
+                        alt="Man riding a horse at a rodeo">
+                    <p>Texas features a diverse cultural blend of Native American, Spanish, Mexican, and Western
+                        influences. It is known for its country music, cowboy culture, rodeos, and ranching. Important
+                        parts of the state's food culture include Tex-Mex cuisine, barbecue, and southern cooking.
+                        For celebrations, Texans often throw fiestas, rodeos, state fairs, and cultural festivals.
+                        Major cities like Dallas, Austin, and San Antonio feature a wide range of international
+                        communities.</p>
+                </section>
+                <div class="texas-charts">
+                    <section id="culture-pie-chart">
+                        <h3>Race and Ethnicity</h3>
+                        <p>% of total population</p>
+                        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                        <div class="texaspie-container">
+                            <canvas id="texasPieChart"></canvas>
+                        </div>
+                        <script>
+                            const ctx = document.getElementById('texasPieChart');
+
+                            new Chart(ctx, {
+                                type: 'pie',
+                                data: {
+                                    labels: ['White', 'Hispanic', 'Black', 'Asian', '2 or more races', 'Other'],
+                                    datasets: [{
+                                        data: [43.5, 38.3, 11.9, 4.4, 1.6, .4],
+                                        backgroundColor: [
+                                            '#002868',
+                                            '#BF0A30',
+                                            '#E0A96D',
+                                            '#6D6875',
+                                            '#6B8E23',
+                                            '#C97A40'
+                                        ],
+                                        borderColor: 'black',
+                                        borderWidth: 2
+                                    }]
+                                },
+                                options: {
+                                    responsive: true,
+                                    maintainAspectRatio: false,
+                                    plugins: {
+                                        legend: {
+                                            position: 'bottom'
+                                        }
+                                    }
+                                }
+                            });
+                        </script>
+                    </section>
+                    <section id="culture-bar-chart">
+                        <h3>Languages spoken</h3>
+                        <p>% of total population</p>
+                        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                        <div class="texasbar-container">
+                            <canvas id="texasBarChart"></canvas>
+                        </div>
+                        <script>
+                            const ctx2 = document.getElementById('texasBarChart');
+
+                            new Chart(ctx2, {
+                                type: 'pie',
+                                data: {
+                                    labels: ['English', 'Spanish', 'Asian and Pacific Islander languages', 'Other Indo-European languages', 'Other languages'],
+                                    datasets: [{
+                                        label: 'Population Percentage',
+                                        data: [64.3, 28.2, 3.5, 2.7, 1.3],
+                                        backgroundColor: [
+                                            '#002868', // English (primary)
+                                            '#BF0A30', // Spanish (strong contrast)
+                                            '#C97A40', // Other
+                                            '#6B8E23',
+                                            '#2F3E46',
+                                        ], borderColor: 'black'
+                                    }]
+                                },
+                                options: {
+                                    responsive: true,
+                                    maintainAspectRatio: false,
+                                    plugins: {
+                                        legend: {
+                                            position: 'bottom'
+                                        }
+                                    }
+                                }
+                            });
+                        </script>
+                    </section>
+                </div>
+            </div>
+        </div>
+        <aside class="facts">
+            <div class="texas-fun-facts">
+                <div class="texas-state-facts">
+                    <h2>Fun Facts</h2>
+                    <div class="texas-fact-container">
+                        <h3>Capital</h3>
+                        <p>Austin</p>
+                    </div>
+                    <div class="texas-fact-container" style="background-color: rgb(244, 239, 228);">
+                        <h3>Population</h3>
+                        <p>31,290,832</p>
+                    </div>
+                    <div class="texas-fact-container">
+                        <h3>Area</h3>
+                        <p>261,258.6 sq mi</p>
+                    </div>
+                    <div class="texas-fact-container" style="background-color: rgb(244, 239, 228);">
+                        <h3>Established</h3>
+                        <p>December 29, 1845</p>
+                    </div>
+                    <div class="texas-fact-container">
+                        <h3>Counties</h3>
+                        <p>254</p>
+                    </div>
+                    <div class="texas-fact-container" style="background-color: rgb(244, 239, 228);">
+                        <h3>GDP (2023)</h3>
+                        <p>$2.6 trillion</p>
+                    </div>
+                </div>
+            </div>
+            <div class="texas-symbols-container">
+                <h2>State Symbols</h2>
+                <div class="texas-symbol">
+                    <h3>State Bird</h3>
+                    <p>Northern Mockingbird</p>
+                </div>
+                <div class="texas-symbol" style="background-color: rgb(244, 239, 228);">
+                    <h3>State Flower</h3>
+                    <p>Bluebonnet</p>
+                </div>
+                <div class="texas-symbol">
+                    <h3>State Tree</h3>
+                    <p>Pecan</p>
+                </div>
+                <div class="texas-symbol" style="background-color: rgb(244, 239, 228);">
+                    <h3>State Animal</h3>
+                    <p>Texas Longhorn</p>
+                </div>
+            </div>
+            <div class="texas-education-container">
+                <h2>Education and Employment</h2>
+                <div class="texas-education">
+                    <h3>Bachelor's Degree or Higher</h3>
+                    <p>35.2%</p>
+                </div>
+                <div class="texas-education" style="background-color: rgb(244, 239, 228);">
+                    <h3>Employement Rate</h3>
+                    <p>62.1%</p>
+                </div>
+                <div class="texas-education">
+                    <h3>Poverty Rate</h3>
+                    <p>12.4%</p>
+                </div>
+            </div>
+            <div class="texas-income-container">
+                <h2>Income and Housing</h2>
+                <div class="texas-income">
+                    <h3>Median Household Income</h3>
+                    <p>$79,721</p>
+                </div>
+                <div class="texas-income">
+                    <h3>Median Gross rent</h3>
+                    <p>$1,475</p>
+                </div>
+                <div class="texas-income">
+                    <h3>Median Property Value</h3>
+                    <p>$283,800</p>
+                </div>
+            </div>
+
+            <div class="cities-nav">
+                <h2>Major Metropolitan Areas</h2>
+                <nav>
+                    <div class="texas-cities">
+                        <h3><a href="austin.html"
+                                target="_blank">Austin</a></h3>
+                        <p>Culture and Capital</p>
+                    </div>
+                    <div class="texas-cities" style="background-color: rgb(244, 239, 228);">
+                        <h3><a href="dallas.html"
+                                target="_blank">Dallas</a></h3>
+                        <p>Business and Modern</p>
+                    </div>
+                    <div class="texas-cities">
+                        <h3><a href="san-antonio.html"
+                                target="_blank">San Antonio</a></h3>
+                        <p>History</p>
+                    </div>
+                    <div class="texas-cities">
+                        <h3 class="current"><a href="index.html"
+                                target="_blank">Texas</a></h3>
+                        <p>state homepage</p>
+                    </div>
+                    <div class="texas-cities">
+                        <h3><a href="contactform.html"
+                                target="_blank">Contact Form</a></h3>
+                        <p>Leave a question</p>
+                    </div>
+                </nav>
+            </div>
+        </aside>
+    </main>
+    <footer class="homepage-footer">
+        <h2>Sources</h2>
+        <ul>
+            <li>
+                <a href="https://www.mangelsen.com/bluebonnet-morning-3266.html">
+                    Mangelsen. Bluebonnet Morning.</a>
+            </li>
+            <li>
+                <a href="https://data.census.gov/profile/Texas">
+                    U.S. Census Bureau. Texas Profile</a>
+            </li>
+            <li>
+                <a href="https://statisticalatlas.com/state/Texas/Race-and-Ethnicity#figure/race-and-ethnicity">
+                    Statistical Atlas. Texas Race and Ethnicity Statistics</a>
+            </li>
+            <li>
+                <a
+                    href="https://www.localprofile.com/lifestyle/2024-guide-to-the-best-bluebonnets-in-north-texas-8510360">
+                    Local Profile. 2024 Guide to the Best Bluebonnets in North Texas</a>
+            </li>
+            <li>
+                <a
+                    href="https://www.txdot.gov/about/campaigns-outreach/bluebonnets-wildflowers/planting-bluebonnets.html">
+                    Texas Department of Transportation. Planting Bluebonnets and Wildflowers</a>
+            </li>
+            <li>
+                <a href="https://blog.tmlirp.org/the-six-flags-of-texas">
+                    Texas Municipal League Intergovernmental Risk Pool. The Six Flags of Texas History</a>
+            </li>
+            <li>
+                <a href="https://www.bls.gov/eag/eag.tx.htm">
+                    U.S. Bureau of Labor Statistics. Texas Economy at a Glance</a>
+            </li>
+            <li>
+                <a href="https://www.texasalmanac.com/articles/physical-regions">
+                    Texas Almanac. Physical Regions</a>
+            </li>
+            <li>
+                <a href="https://gov.texas.gov/business/page/target-industries">
+                    Office of the Governor of Texas. Target Industry Clusters</a>
+            </li>
+            <li>
+                <a
+                    href="https://www.iexplore.com/articles/travel-guides/north-america/united-states/texas/history-and-culture">
+                    iExplore. Texas History and Culture</a>
+            </li>
+        </ul>
+    </footer>
+</body>
+
+</html>
